@@ -216,3 +216,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# Project Generated Files
+Artifacts/
+artifacts/
+logs/
+mlruns/
+prediction_output/
+
+# OS Files
+.DS_Store
+Thumbs.db
